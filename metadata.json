@@ -1,0 +1,6 @@
+{
+  "name": "Happy 20th Birthday, Oji Saputra",
+  "description": "A little digital memory book built with love for Oji Saputra's 20th birthday.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

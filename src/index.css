@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-velvet: #2A0D17;
+  --color-velvet-deep: #18070D;
+  --color-paper: #FBF6F0;
+  --color-paper-blush: #F7ECEE;
+  --color-ink: #2A1D1F;
+  --color-ink-muted: #6E595C;
+  --color-rose-accent: #9B2847;
+  --color-rose-deep: #7A1B35;
+  --color-gold-foil: #DFBC94;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #1A0B11;
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Tactile archival cotton paper texture */
+.scrapbook-paper {
+  background-color: #FBF6F0;
+  background-image:
+    radial-gradient(rgba(155, 40, 71, 0.03) 1px, transparent 0),
+    radial-gradient(rgba(140, 108, 84, 0.04) 1px, transparent 0);
+  background-size: 22px 22px, 34px 34px;
+  background-position: 0 0, 11px 13px;
+}
+
+/* Velvet embossed romantic book cover texture */
+.velvet-cover {
+  background: radial-gradient(
+    ellipse at 50% 24%,
+    #4F172B 0%,
+    #320D1A 52%,
+    #1D070F 100%
+  );
+}
+
+/* Subtle horizontal stationery rules */
+.stationery-rules {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 23px,
+    rgba(182, 155, 145, 0.22) 23px,
+    rgba(182, 155, 145, 0.22) 24px
+  );
+}
+
+/* Realistic book spine edge lighting */
+.spine-edge {
+  background: linear-gradient(
+    90deg,
+    rgba(25, 8, 14, 0.22) 0%,
+    rgba(25, 8, 14, 0.06) 8px,
+    rgba(255, 255, 255, 0.28) 13px,
+    transparent 22px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
